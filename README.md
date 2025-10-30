@@ -68,4 +68,5 @@ var hello = function() { console.log(“Hi”) }
 **Answer:** Error: hello is not a function
 
 Write what happened and why. Write one sentence: What gets hoisted? What does not get hoisted fully?
+<br>
 **Answer:** Function declarations are hoisted means they can be called before declaration while function expression aren't hoisted so they cause an error if they are called before declaration.
